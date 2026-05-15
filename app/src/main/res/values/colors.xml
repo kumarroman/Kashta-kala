@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wood_dark">#3E2723</color>
+    <color name="wood_medium">#5D4037</color>
+    <color name="wood_light">#8D6E63</color>
+    <color name="orange_accent">#E64A19</color>
+    <color name="cream_bg">#FFF8E1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+</resources>
